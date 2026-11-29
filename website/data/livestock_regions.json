@@ -1,0 +1,228 @@
+{
+ "updated": "2026-11-29",
+ "census": {
+  "title": "National Sample Census of Agriculture 2019/20 (NBS), smallholder figures as of 1 August 2020",
+  "atlas": "https://www.nbs.go.tz/nbs/takwimu/Agriculture/2019-20_Agri_Census_Atlas.pdf",
+  "report": "https://www.fao.org/fileadmin/templates/ess/ess_test_folder/World_Census_Agriculture/WCA_2020/WCA_2020_new_doc/TZA_REP1_ENG_2020.pdf"
+ },
+ "animals": [
+  {
+   "k": "ngombe",
+   "sw": "Ng'ombe",
+   "en": "Cattle",
+   "color": "#7a4a2a",
+   "market": "Ng'ombe",
+   "total": 33928391,
+   "unit_sw": "ng'ombe",
+   "unit_en": "cattle",
+   "top": [
+    [
+     "Tabora",
+     2841191,
+     8.5
+    ],
+    [
+     "Arusha",
+     2610334,
+     7.79
+    ],
+    [
+     "Simiyu",
+     2601523,
+     7.8
+    ]
+   ],
+   "low": [
+    [
+     "Dar es Salaam",
+     81319,
+     0.2
+    ]
+   ]
+  },
+  {
+   "k": "mbuzi",
+   "sw": "Mbuzi",
+   "en": "Goats",
+   "color": "#8d6e3f",
+   "market": "Mbuzi",
+   "total": 24568396,
+   "unit_sw": "mbuzi",
+   "unit_en": "goats",
+   "top": [
+    [
+     "Manyara",
+     2380072,
+     9.7
+    ],
+    [
+     "Dodoma",
+     1663483,
+     6.8
+    ],
+    [
+     "Arusha",
+     1597787,
+     6.5
+    ]
+   ],
+   "low": [
+    [
+     "Dar es Salaam",
+     45830,
+     0.2
+    ]
+   ]
+  },
+  {
+   "k": "kondoo",
+   "sw": "Kondoo",
+   "en": "Sheep",
+   "color": "#9e9e9e",
+   "market": "Kondoo",
+   "total": 8516990,
+   "unit_sw": "kondoo",
+   "unit_en": "sheep",
+   "top": [
+    [
+     "Arusha",
+     1576091,
+     18.6
+    ],
+    [
+     "Manyara",
+     937541,
+     11.0
+    ],
+    [
+     "Mwanza",
+     604674,
+     7.1
+    ]
+   ],
+   "low": []
+  },
+  {
+   "k": "kuku",
+   "sw": "Kuku",
+   "en": "Chickens",
+   "color": "#c0832a",
+   "market": null,
+   "total": 87659580,
+   "unit_sw": "kuku",
+   "unit_en": "chickens",
+   "top": [
+    [
+     "Dar es Salaam",
+     8900000,
+     12.4
+    ],
+    [
+     "Tabora",
+     5000000,
+     6.9
+    ],
+    [
+     "Dodoma",
+     4200000,
+     5.9
+    ]
+   ],
+   "low": [
+    [
+     "Katavi",
+     700000,
+     1.0
+    ]
+   ]
+  },
+  {
+   "k": "maziwa",
+   "sw": "Maziwa ya ng'ombe",
+   "en": "Cow milk",
+   "color": "#4f86b0",
+   "market": null,
+   "total": null,
+   "unit_sw": "lita kwa mwaka",
+   "unit_en": "litres a year",
+   "top": [
+    [
+     "Arusha",
+     247907946,
+     8.1
+    ],
+    [
+     "Dodoma",
+     222738296,
+     7.2
+    ],
+    [
+     "Tabora",
+     200205273,
+     6.5
+    ]
+   ],
+   "low": [
+    [
+     "Mtwara",
+     5876683,
+     0.2
+    ]
+   ]
+  },
+  {
+   "k": "mayai",
+   "sw": "Mayai",
+   "en": "Eggs",
+   "color": "#d9a441",
+   "market": null,
+   "total": null,
+   "unit_sw": "mayai kwa mwaka",
+   "unit_en": "eggs a year",
+   "top": [
+    [
+     "Mbeya",
+     276000000,
+     6.7
+    ],
+    [
+     "Kagera",
+     235000000,
+     5.8
+    ],
+    [
+     "Dodoma",
+     214000000,
+     5.3
+    ]
+   ],
+   "low": [
+    [
+     "Katavi",
+     36000000,
+     0.9
+    ]
+   ]
+  }
+ ],
+ "market_region": {
+  "Meserani": "Arusha",
+  "Themi": "Arusha",
+  "Longido": "Arusha",
+  "Nyamatala": "Mwanza",
+  "Ipuli": "Tabora",
+  "Igunga": "Tabora",
+  "Mhunze": "Shinyanga",
+  "Kizota": "Dodoma",
+  "Horohoro": "Tanga",
+  "Rukole": "Kagera",
+  "Murusagamba": "Kagera",
+  "Mutukula": "Kagera",
+  "Buzirayombo": "Geita",
+  "Pugu": "Dar es Salaam"
+ },
+ "prices_source": {
+  "title": "Wizara ya Mifugo na Uvuvi, bei za mifugo minadani",
+  "url": "https://www.mifugouvuvi.go.tz/publications/bei-za-mifugo"
+ }
+}

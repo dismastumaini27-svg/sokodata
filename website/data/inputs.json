@@ -1,0 +1,415 @@
+{
+ "updated": "2026-11-29",
+ "fertilizer": {
+  "product": "DAP",
+  "bag_kg": 50,
+  "effective": "2026-09-30",
+  "subsidy": 63402,
+  "wards": 3968,
+  "source": "TFRA, Bei elekezi ya mbolea ya DAP kilo 50 kuanzia 30/09/2026",
+  "url": "https://www.tfra.go.tz/uploads/documents/sw-1790757296-20260929%20DAP%2050KG.pdf",
+  "regions": {
+   "Arusha": {
+    "wards": 159,
+    "farmer_min": 88015,
+    "farmer_max": 95458,
+    "farmer_med": 88671,
+    "sell_med": 152073,
+    "gap_vs_dar": 13862
+   },
+   "Kilimanjaro": {
+    "wards": 169,
+    "farmer_min": 86028,
+    "farmer_max": 88601,
+    "farmer_med": 87225,
+    "sell_med": 150626,
+    "gap_vs_dar": 12415
+   },
+   "Manyara": {
+    "wards": 142,
+    "farmer_min": 89835,
+    "farmer_max": 94709,
+    "farmer_med": 91044,
+    "sell_med": 154446,
+    "gap_vs_dar": 16235
+   },
+   "Tanga": {
+    "wards": 248,
+    "farmer_min": 82965,
+    "farmer_max": 87295,
+    "farmer_med": 85003,
+    "sell_med": 148405,
+    "gap_vs_dar": 10194
+   },
+   "Mbeya": {
+    "wards": 179,
+    "farmer_min": 88585,
+    "farmer_max": 94571,
+    "farmer_med": 90821,
+    "sell_med": 154223,
+    "gap_vs_dar": 16012
+   },
+   "Njombe": {
+    "wards": 108,
+    "farmer_min": 88033,
+    "farmer_max": 92869,
+    "farmer_med": 89721,
+    "sell_med": 153123,
+    "gap_vs_dar": 14912
+   },
+   "Ruvuma": {
+    "wards": 173,
+    "farmer_min": 89655,
+    "farmer_max": 96828,
+    "farmer_med": 92889,
+    "sell_med": 156291,
+    "gap_vs_dar": 18080
+   },
+   "Songwe": {
+    "wards": 93,
+    "farmer_min": 91350,
+    "farmer_max": 95927,
+    "farmer_med": 93141,
+    "sell_med": 156543,
+    "gap_vs_dar": 18332
+   },
+   "Iringa": {
+    "wards": 108,
+    "farmer_min": 86620,
+    "farmer_max": 92232,
+    "farmer_med": 88312,
+    "sell_med": 151714,
+    "gap_vs_dar": 13502
+   },
+   "Katavi": {
+    "wards": 58,
+    "farmer_min": 93111,
+    "farmer_max": 99877,
+    "farmer_med": 97204,
+    "sell_med": 160606,
+    "gap_vs_dar": 22396
+   },
+   "Rukwa": {
+    "wards": 97,
+    "farmer_min": 93635,
+    "farmer_max": 99844,
+    "farmer_med": 96836,
+    "sell_med": 160238,
+    "gap_vs_dar": 22027
+   },
+   "Dar es Salaam": {
+    "wards": 103,
+    "farmer_min": 74632,
+    "farmer_max": 75392,
+    "farmer_med": 74809,
+    "sell_med": 138211,
+    "gap_vs_dar": 0
+   },
+   "Dodoma": {
+    "wards": 208,
+    "farmer_min": 85585,
+    "farmer_max": 89425,
+    "farmer_med": 86934,
+    "sell_med": 150336,
+    "gap_vs_dar": 12125
+   },
+   "Geita": {
+    "wards": 122,
+    "farmer_min": 93218,
+    "farmer_max": 96613,
+    "farmer_med": 94513,
+    "sell_med": 157915,
+    "gap_vs_dar": 19704
+   },
+   "Kagera": {
+    "wards": 192,
+    "farmer_min": 94598,
+    "farmer_max": 99000,
+    "farmer_med": 96490,
+    "sell_med": 159892,
+    "gap_vs_dar": 21682
+   },
+   "Kigoma": {
+    "wards": 139,
+    "farmer_min": 93550,
+    "farmer_max": 98817,
+    "farmer_med": 94982,
+    "sell_med": 158384,
+    "gap_vs_dar": 20173
+   },
+   "Lindi": {
+    "wards": 157,
+    "farmer_min": 85931,
+    "farmer_max": 89053,
+    "farmer_med": 87367,
+    "sell_med": 150769,
+    "gap_vs_dar": 12558
+   },
+   "Mara": {
+    "wards": 179,
+    "farmer_min": 94202,
+    "farmer_max": 99359,
+    "farmer_med": 96696,
+    "sell_med": 160098,
+    "gap_vs_dar": 21887
+   },
+   "Morogoro": {
+    "wards": 214,
+    "farmer_min": 83164,
+    "farmer_max": 88320,
+    "farmer_med": 85156,
+    "sell_med": 148558,
+    "gap_vs_dar": 10346
+   },
+   "Mtwara": {
+    "wards": 191,
+    "farmer_min": 87038,
+    "farmer_max": 89624,
+    "farmer_med": 88219,
+    "sell_med": 151621,
+    "gap_vs_dar": 13410
+   },
+   "Mwanza": {
+    "wards": 192,
+    "farmer_min": 93083,
+    "farmer_max": 97166,
+    "farmer_med": 94566,
+    "sell_med": 157968,
+    "gap_vs_dar": 19758
+   },
+   "Pwani": {
+    "wards": 132,
+    "farmer_min": 81394,
+    "farmer_max": 85902,
+    "farmer_med": 82644,
+    "sell_med": 146046,
+    "gap_vs_dar": 7834
+   },
+   "Shinyanga": {
+    "wards": 130,
+    "farmer_min": 91677,
+    "farmer_max": 95274,
+    "farmer_med": 93401,
+    "sell_med": 156803,
+    "gap_vs_dar": 18592
+   },
+   "Simiyu": {
+    "wards": 133,
+    "farmer_min": 92608,
+    "farmer_max": 94428,
+    "farmer_med": 93424,
+    "sell_med": 156826,
+    "gap_vs_dar": 18615
+   },
+   "Singida": {
+    "wards": 136,
+    "farmer_min": 86704,
+    "farmer_max": 90977,
+    "farmer_med": 88650,
+    "sell_med": 152052,
+    "gap_vs_dar": 13840
+   },
+   "Tabora": {
+    "wards": 206,
+    "farmer_min": 89965,
+    "farmer_max": 97708,
+    "farmer_med": 91473,
+    "sell_med": 154874,
+    "gap_vs_dar": 16663
+   }
+  },
+  "others": [
+   {
+    "product": "CAN",
+    "bag_kg": 50,
+    "effective": "2026-09-30",
+    "url": "https://www.tfra.go.tz/uploads/documents/sw-1790757524-20260929%20CAN%2050KG.pdf"
+   },
+   {
+    "product": "UREA",
+    "bag_kg": 50,
+    "effective": "2026-05-19",
+    "url": "https://www.tfra.go.tz/uploads/documents/sw-1779169887-UREA%2050KG.pdf"
+   }
+  ],
+  "list_url": "https://www.tfra.go.tz/publications/fertilizer-indicative-prices-2026"
+ },
+ "roads": {
+  "towns": [
+   "Dodoma",
+   "Dar es Salaam",
+   "Kigoma",
+   "Mwanza",
+   "Arusha",
+   "Mbeya",
+   "Tanga",
+   "Mtwara"
+  ],
+  "km": [
+   [
+    0,
+    451,
+    807,
+    701,
+    425,
+    594,
+    588,
+    1007
+   ],
+   [
+    451,
+    0,
+    1258,
+    1152,
+    646,
+    822,
+    354,
+    556
+   ],
+   [
+    807,
+    1258,
+    0,
+    633,
+    1090,
+    860,
+    1525,
+    1814
+   ],
+   [
+    701,
+    1152,
+    633,
+    0,
+    787,
+    924,
+    1222,
+    1708
+   ],
+   [
+    425,
+    646,
+    1090,
+    787,
+    0,
+    1020,
+    435,
+    1202
+   ],
+   [
+    594,
+    822,
+    860,
+    924,
+    1020,
+    0,
+    959,
+    1122
+   ],
+   [
+    588,
+    354,
+    1525,
+    1222,
+    435,
+    959,
+    0,
+    910
+   ],
+   [
+    1007,
+    556,
+    1814,
+    1708,
+    1202,
+    1122,
+    910,
+    0
+   ]
+  ],
+  "hours": [
+   [
+    0,
+    8,
+    13,
+    11,
+    7,
+    11,
+    9,
+    17
+   ],
+   [
+    8,
+    0,
+    22,
+    20,
+    13,
+    15,
+    6.5,
+    9
+   ],
+   [
+    13,
+    22,
+    0,
+    12,
+    17,
+    15.5,
+    22,
+    31
+   ],
+   [
+    11,
+    20,
+    12,
+    0,
+    12,
+    16,
+    19,
+    30
+   ],
+   [
+    7,
+    13,
+    17,
+    12,
+    0,
+    17,
+    8,
+    22
+   ],
+   [
+    11,
+    15,
+    15.5,
+    16,
+    17,
+    0,
+    18.5,
+    17
+   ],
+   [
+    9,
+    6.5,
+    22,
+    19,
+    8,
+    18.5,
+    0,
+    15
+   ],
+   [
+    17,
+    9,
+    31,
+    30,
+    22,
+    17,
+    15,
+    0
+   ]
+  ],
+  "source": "WFP Logistics Cluster, Logistics Capacity Assessment: Tanzania road network",
+  "url": "https://dlca.logcluster.org/print-preview-current-section/2145"
+ }
+}
