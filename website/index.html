@@ -13,30 +13,46 @@
 <div id="site-header"></div>
 
 <section class="home-hero"><div class="wrap">
-  <div>
-    <p class="eyebrow"><span class="sw">Bei za soko · mikoa yote · kila wiki</span><span class="en">Market prices · every region · every week</span></p>
-    <h1><span class="sw">Jua bei ya soko kabla hujauza au kununua</span><span class="en">Know the market price before you sell or buy</span></h1>
+  <div class="hero-copy">
+    <p class="eyebrow pill"><span class="live-dot" aria-hidden="true"></span><span class="sw">Bei za soko · mikoa yote · kila wiki</span><span class="en">Market prices · every region · every week</span></p>
+    <h1><span class="sw">Jua <span class="hl">bei ya soko</span> kabla hujauza au kununua</span><span class="en">Know the <span class="hl">market price</span> before you sell or buy</span></h1>
     <p class="lead"><span class="sw">SokoData inakusanya bei rasmi za mazao na mifugo kutoka taarifa za wizara, inazipanga kwa mkoa na wiki, na kuziweka wazi kwa wakulima, wafanyabiashara, watafiti na watunga sera.</span><span class="en">SokoData gathers official crop and livestock prices from ministry reports, organises them by region and week, and makes them open to farmers, traders, researchers and policy makers.</span></p>
     <div class="cta">
-      <a class="btn" href="prices.html"><span class="sw">Angalia bei za wiki</span><span class="en">See this week's prices</span></a>
+      <a class="btn" href="prices.html"><span class="sw">Angalia bei za wiki</span><span class="en">See this week's prices</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       <a class="btn ghost" href="data.html"><span class="sw">Omba data</span><span class="en">Request data</span></a>
     </div>
     <div class="stats" id="stats"></div>
   </div>
-  <figure>
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kariakoo_market_dar_es_salaam_2.jpg?width=1200" alt="Soko la Kariakoo, Dar es Salaam">
+  <figure class="hero-media">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kariakoo_market_dar_es_salaam_2.jpg?width=1200" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Kariakoo_market_dar_es_salaam_2.jpg?width=640 640w, https://commons.wikimedia.org/wiki/Special:FilePath/Kariakoo_market_dar_es_salaam_2.jpg?width=1200 1200w" sizes="(max-width: 860px) 100vw, 560px" width="1200" height="900" fetchpriority="high" alt="Soko la Kariakoo, Dar es Salaam">
+    <div class="hero-card" id="heroCard" aria-live="polite"></div>
     <figcaption class="credit"><span class="sw">Soko la Kariakoo, Dar es Salaam</span><span class="en">Kariakoo market, Dar es Salaam</span> · Moongateclimber, <a href="https://commons.wikimedia.org/wiki/File:Kariakoo_market_dar_es_salaam_2.jpg" rel="noopener">public domain</a></figcaption>
   </figure>
 </div></section>
 
+<section class="band flush-top"><div class="wrap">
+  <div class="audience">
+    <div><span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg></span>
+      <h3><span class="sw">Wakulima</span><span class="en">Farmers</span></h3>
+      <p><span class="sw">Linganisha bei ya mkoa wako na masoko mengine kabla ya kuuza mazao yako.</span><span class="en">Compare your region's price with other markets before you sell your harvest.</span></p></div>
+    <div><span class="icon-badge gold"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.4-4.4A2 2 0 0 1 7.8 2h8.4a2 2 0 0 1 1.4.6L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2 2.7 2.7 0 0 1-2-1 2.7 2.7 0 0 1-2 1 2.7 2.7 0 0 1-2-1 2.7 2.7 0 0 1-2 1 2.7 2.7 0 0 1-2-1 2.7 2.7 0 0 1-2 1 2.7 2.7 0 0 1-2-1 2.7 2.7 0 0 1-2 1 2 2 0 0 1-2-2V7"/></svg></span>
+      <h3><span class="sw">Wafanyabiashara</span><span class="en">Traders</span></h3>
+      <p><span class="sw">Ona kila wiki mikoa yenye bei ya chini na ya juu kwa kila zao.</span><span class="en">See each week which regions have the lowest and highest price for every crop.</span></p></div>
+    <div><span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+      <h3><span class="sw">Watafiti na watunga sera</span><span class="en">Researchers and policy makers</span></h3>
+      <p><span class="sw">Historia ya bei tangu 2024, kila bei ikiwa na kiungo cha taarifa ya asili.</span><span class="en">Price history since 2024, every price linked to its original report.</span></p></div>
+  </div>
+</div></section>
+
 <section class="band soft" id="hmSection"><div class="wrap">
   <div class="band-head">
-    <div><h2><span class="sw">Ramani ya bei za wiki hii</span><span class="en">This week's price map</span></h2>
+    <div><p class="eyebrow"><span class="sw">Ramani</span><span class="en">Map</span></p>
+    <h2><span class="sw">Ramani ya bei za wiki hii</span><span class="en">This week's price map</span></h2>
     <p id="latestSub"></p></div>
     <a class="btn ghost small" href="prices.html"><span class="sw">Bei zote na historia</span><span class="en">All prices and history</span></a>
   </div>
   <div class="hm-grid">
-    <div>
+    <div class="hm-map">
       <div class="map-wrap" id="hmWrap"><div id="hmSvg"></div><div class="map-tip" id="hmTip" hidden></div></div>
       <div class="map-legend" id="hmLegend"></div>
       <p class="credit"><span class="sw">Elekeza au gusa mkoa kuona bei zake zote. Mipaka: NBS Tanzania kupitia geoBoundaries (CC BY 4.0)</span><span class="en">Point at or tap a region to see all its prices. Boundaries: Tanzania NBS via geoBoundaries (CC BY 4.0)</span></p>
@@ -49,28 +65,31 @@
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="band-head"><div><h2><span class="sw">Unachopata SokoData</span><span class="en">What SokoData offers</span></h2></div></div>
+  <div class="band-head"><div><p class="eyebrow"><span class="sw">Huduma</span><span class="en">Services</span></p><h2><span class="sw">Unachopata SokoData</span><span class="en">What SokoData offers</span></h2></div></div>
   <div class="cards3">
     <article class="feature">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dry_maize_for_harvesting-Tanzania.jpg?width=800" alt="" loading="lazy">
+      <div class="media"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dry_maize_for_harvesting-Tanzania.jpg?width=800" alt="" loading="lazy" width="800" height="533">
+        <span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.1 5.6a2 2 0 0 0 1.8 0l3.7-1.9a1 1 0 0 1 1.4.9v12.8a1 1 0 0 1-.6.9l-4.5 2.3a2 2 0 0 1-1.8 0l-4.2-2.1a2 2 0 0 0-1.8 0l-3.7 1.8a1 1 0 0 1-1.4-.9V6.6a1 1 0 0 1 .6-.9l4.5-2.3a2 2 0 0 1 1.8 0z"/><path d="M15 5.8v15"/><path d="M9 3.2v15"/></svg></span></div>
       <div><h3><span class="sw">Bei na ramani</span><span class="en">Prices and map</span></h3>
       <p><span class="sw">Bei za jumla za mazao 7 kwa mikoa zaidi ya 20, ramani shirikishi, mwenendo wa bei kwa muda na bei za minada ya mifugo.</span><span class="en">Wholesale prices of 7 crops in more than 20 regions, an interactive map, price trends over time and livestock auction prices.</span></p>
-      <a class="more" href="prices.html"><span class="sw">Fungua bei →</span><span class="en">Open prices →</span></a></div>
+      <a class="more" href="prices.html"><span class="sw">Fungua bei</span><span class="en">Open prices</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </article>
     <article class="feature">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Local_market_in_tanzania_bunju.jpg?width=800" alt="" loading="lazy">
+      <div class="media"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Local_market_in_tanzania_bunju.jpg?width=800" alt="" loading="lazy" width="800" height="533">
+        <span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg></span></div>
       <div><h3><span class="sw">Data kwa ombi</span><span class="en">Data on request</span></h3>
       <p><span class="sw">Unahitaji bei za mkoa, zao au kipindi fulani kwa ajili ya utafiti au biashara? Tuma ombi, tutakutumia data pamoja na chanzo cha kila bei.</span><span class="en">Need prices for a region, crop or period for research or business? Send a request and we will send you the data with the source of every price.</span></p>
-      <a class="more" href="data.html"><span class="sw">Omba data →</span><span class="en">Request data →</span></a></div>
+      <a class="more" href="data.html"><span class="sw">Omba data</span><span class="en">Request data</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </article>
     <article class="feature">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_usaid.africa_-_Maza_Wanawake_Kwanza_Growers_Association.jpg?width=800" alt="" loading="lazy">
+      <div class="media"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_usaid.africa_-_Maza_Wanawake_Kwanza_Growers_Association.jpg?width=800" alt="" loading="lazy" width="800" height="533">
+        <span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span></div>
       <div><h3><span class="sw">Mradi wa wazi</span><span class="en">An open project</span></h3>
       <p><span class="sw">Jukwaa la Kitanzania lenye msimbo wazi kwenye GitHub, ili wengine waweze kujenga juu yake.</span><span class="en">A Tanzanian platform whose code is open on GitHub, so others can build on it.</span></p>
-      <a class="more" href="project.html"><span class="sw">Soma kuhusu mradi →</span><span class="en">Read about the project →</span></a></div>
+      <a class="more" href="project.html"><span class="sw">Soma kuhusu mradi</span><span class="en">Read about the project</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
     </article>
   </div>
-  <p class="credit"><span class="sw">Picha</span><span class="en">Photos</span>: Evancez, <a href="https://commons.wikimedia.org/wiki/File:Dry_maize_for_harvesting-Tanzania.jpg" rel="noopener">CC BY-SA 4.0</a> · Rasheed Hamis, <a href="https://commons.wikimedia.org/wiki/File:Local_market_in_tanzania_bunju.jpg" rel="noopener">CC BY-SA 4.0</a> · USAID, <a href="https://commons.wikimedia.org/wiki/File:Flickr_-_usaid.africa_-_Maza_Wanawake_Kwanza_Growers_Association.jpg" rel="noopener">public domain</a></p>
+  <p class="credit gap-top"><span class="sw">Picha</span><span class="en">Photos</span>: Evancez, <a href="https://commons.wikimedia.org/wiki/File:Dry_maize_for_harvesting-Tanzania.jpg" rel="noopener">CC BY-SA 4.0</a> · Rasheed Hamis, <a href="https://commons.wikimedia.org/wiki/File:Local_market_in_tanzania_bunju.jpg" rel="noopener">CC BY-SA 4.0</a> · USAID, <a href="https://commons.wikimedia.org/wiki/File:Flickr_-_usaid.africa_-_Maza_Wanawake_Kwanza_Growers_Association.jpg" rel="noopener">public domain</a></p>
 </div></section>
 
 <section class="band soft"><div class="wrap">
@@ -80,7 +99,7 @@
     <div><h3><span class="sw">Dira</span><span class="en">Vision</span></h3>
     <p><span class="sw">Tanzania ambapo kila mkulima na mfanyabiashara anafanya maamuzi kwa kutumia taarifa sahihi za bei.</span><span class="en">A Tanzania where every farmer and trader makes decisions with accurate price information.</span></p></div>
   </div>
-  <p style="margin:20px 0 0"><a href="about.html"><span class="sw">Zaidi kuhusu sisi →</span><span class="en">More about us →</span></a></p>
+  <p class="gap-top"><a class="more" href="about.html"><span class="sw">Zaidi kuhusu sisi</span><span class="en">More about us</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
 </div></section>
 
 <div id="site-footer"></div>

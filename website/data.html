@@ -17,7 +17,7 @@
   <p><span class="sw">Jaza fomu hapa chini ukieleza data unayohitaji na matumizi yake. Tutakutumia faili (Excel au CSV) kwa barua pepe, kila bei ikiwa na chanzo chake.</span><span class="en">Fill in the form below with the data you need and how you will use it. We will email you a file (Excel or CSV), with the source of every price.</span></p>
 </div></section>
 
-<main class="wrap prose-page" style="display:grid;gap:40px">
+<main class="wrap prose-page stack-lg">
 
 <section id="ombi" class="two-col">
   <div class="prose">
@@ -28,7 +28,7 @@
       <li><span class="sw">Mashirika na benki: bei za masoko maalum kwa kipindi maalum</span><span class="en">Organisations and banks: prices for chosen markets and periods</span></li>
       <li><span class="sw">Waandishi wa habari: takwimu za haraka zenye chanzo</span><span class="en">Journalists: quick figures with their source</span></li>
     </ul>
-    <figure class="photo" style="margin-top:8px"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tomato_wholesale_market_in_Tanzania.jpg?width=900" alt="" loading="lazy" style="aspect-ratio:16/10">
+    <figure class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tomato_wholesale_market_in_Tanzania.jpg?width=900" alt="" loading="lazy" class="wide">
     <figcaption class="credit"><span class="sw">Soko la jumla la nyanya</span><span class="en">Tomato wholesale market</span> · Steadfast Gazelle, <a href="https://commons.wikimedia.org/wiki/File:Tomato_wholesale_market_in_Tanzania.jpg" rel="noopener">CC BY 4.0</a></figcaption></figure>
   </div>
   <form class="form card" data-form="request" novalidate>
@@ -57,16 +57,16 @@
   </form>
 </section>
 
-<section id="pakua" style="display:grid;gap:14px">
+<section id="pakua" class="stack-md">
   <h2><span class="sw">Data tuliyonayo</span><span class="en">Data we hold</span></h2>
   <div class="dl-grid">
-    <div class="dl-card"><h3><span class="sw">Bei za mazao</span><span class="en">Crop prices</span></h3><p id="nCrops"></p></div>
-    <div class="dl-card"><h3><span class="sw">Bei za mifugo</span><span class="en">Livestock prices</span></h3><p id="nLive"></p></div>
-    <div class="dl-card"><h3><span class="sw">Bei kwenye magazeti</span><span class="en">Prices in newspapers</span></h3><p id="nNews"></p></div>
+    <div class="dl-card"><span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg></span><h3><span class="sw">Bei za mazao</span><span class="en">Crop prices</span></h3><p id="nCrops"></p></div>
+    <div class="dl-card"><span class="icon-badge gold"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span><h3><span class="sw">Bei za mifugo</span><span class="en">Livestock prices</span></h3><p id="nLive"></p></div>
+    <div class="dl-card"><span class="icon-badge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></svg></span><h3><span class="sw">Bei kwenye magazeti</span><span class="en">Prices in newspapers</span></h3><p id="nNews"></p></div>
   </div>
 </section>
 
-<section style="display:grid;gap:12px">
+<section class="stack-md">
   <h2><span class="sw">Safu za faili utakalopokea</span><span class="en">Columns in the file you receive</span></h2>
   <div class="tablewrap"><table class="dict">
     <thead><tr><th><span class="sw">Safu</span><span class="en">Column</span></th><th><span class="sw">Maana</span><span class="en">Meaning</span></th></tr></thead>
@@ -80,7 +80,7 @@
       <tr><td>needs_review</td><td><span class="sw">TRUE kama badiliko ni zaidi ya 30%; angalia taarifa ya asili</span><span class="en">TRUE if the change is over 30%; check the original report</span></td></tr>
       <tr><td>source_url</td><td><span class="sw">Kiungo cha taarifa ya wizara (PDF)</span><span class="en">Link to the ministry report (PDF)</span></td></tr>
     </tbody></table></div>
-  <h3 style="margin-top:8px"><span class="sw">Jinsi ya kutaja</span><span class="en">How to cite</span></h3>
+  <h3><span class="sw">Jinsi ya kutaja</span><span class="en">How to cite</span></h3>
   <p class="cite" id="cite"></p>
 </section>
 
