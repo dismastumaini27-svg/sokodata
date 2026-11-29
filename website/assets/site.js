@@ -10,6 +10,7 @@
   const NAV = [
     ["home", "index.html", "Nyumbani", "Home"],
     ["prices", "prices.html", "Bei", "Prices"],
+    ["regions", "regions.html", "Mazao kwa mkoa", "Crops by region"],
     ["data", "data.html", "Data", "Data"],
     ["about", "about.html", "Kuhusu sisi", "About us"],
     ["project", "project.html", "Mradi", "The project"]
@@ -21,7 +22,7 @@
 
   const head = document.getElementById("site-header");
   if (head) head.outerHTML = `<header class="site-head"><div class="wrap">
-    <a class="logo" href="index.html">Soko<span>Data</span><small>Tanzania</small></a>
+    <a class="logo logo-img" href="index.html"><img src="assets/logo.png" alt="SokoData Tanzania" width="110" height="44"></a>
     <nav class="site-nav" aria-label="Main">${NAV.map(([k, href, sw, en]) => `<a href="${href}"${k === page ? ' aria-current="page"' : ""}>${L(sw, en)}</a>`).join("")}</nav>
     <div class="head-tools"><div class="lang" role="group" aria-label="Lugha / Language">
       <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><button id="lang-sw" type="button" aria-pressed="${lang === "sw"}">SW</button><button id="lang-en" type="button" aria-pressed="${lang === "en"}">EN</button>
@@ -40,7 +41,7 @@
       </form>
     </div></section>
     <div class="wrap foot-cols">
-      <div><a class="logo" href="index.html">Soko<span>Data</span><small>Tanzania</small></a>
+      <div><a class="logo logo-img" href="index.html"><img src="assets/logo.png" alt="SokoData Tanzania" width="110" height="44"></a>
         <p style="margin-top:8px">${L("Bei za mazao na mifugo Tanzania, zilizo wazi na zenye vyanzo.", "Tanzanian crop and livestock prices, open and sourced.")}</p></div>
       <div><h4>${L("Tovuti", "Site")}</h4><ul>${NAV.map(([k, href, sw, en]) => `<li><a href="${href}">${L(sw, en)}</a></li>`).join("")}</ul></div>
       <div><h4>Data</h4><ul>
