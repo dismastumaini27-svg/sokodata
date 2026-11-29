@@ -47,14 +47,20 @@
 <section class="band soft" id="hmSection"><div class="wrap">
   <div class="band-head">
     <div><p class="eyebrow"><span class="sw">Ramani</span><span class="en">Map</span></p>
-    <h2><span class="sw">Ramani ya bei za wiki hii</span><span class="en">This week's price map</span></h2>
+    <h2><span class="sw">Ramani ya bei na hali ya hewa</span><span class="en">Prices and weather map</span></h2>
     <p id="latestSub"></p></div>
     <a class="btn ghost small" href="prices.html"><span class="sw">Bei zote na historia</span><span class="en">All prices and history</span></a>
+  </div>
+  <div class="layer-switch" id="hmLayer" role="group" aria-label="Map layer">
+    <button type="button" data-l="price" aria-pressed="true"><span class="sw">Bei</span><span class="en">Prices</span></button>
+    <button type="button" data-l="rain" aria-pressed="false"><span class="sw">Mvua</span><span class="en">Rainfall</span></button>
+    <button type="button" data-l="temp" aria-pressed="false"><span class="sw">Joto</span><span class="en">Temperature</span></button>
   </div>
   <div class="hm-grid">
     <div class="hm-map">
       <div class="map-wrap" id="hmWrap"><div id="hmSvg"></div><div class="map-tip" id="hmTip" hidden></div></div>
       <div class="map-legend" id="hmLegend"></div>
+      <p class="credit" id="hmWxNote"></p>
       <p class="credit"><span class="sw">Elekeza au gusa mkoa kuona bei zake zote. Mipaka: NBS Tanzania kupitia geoBoundaries (CC BY 4.0)</span><span class="en">Point at or tap a region to see all its prices. Boundaries: Tanzania NBS via geoBoundaries (CC BY 4.0)</span></p>
     </div>
     <div>
