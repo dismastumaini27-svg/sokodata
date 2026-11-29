@@ -7,6 +7,15 @@
 <meta name="title-sw" content="SokoData Tanzania · Bei za mazao na mifugo">
 <meta name="title-en" content="SokoData Tanzania · Crop and livestock prices">
 <meta name="description" content="Bei za mazao na mifugo Tanzania: wazi, zenye vyanzo, kila wiki. Tanzanian crop and livestock prices, open and sourced.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="SokoData Tanzania">
+<meta property="og:description" content="Bei za mazao, mifugo na hali ya hewa Tanzania · Crop, livestock and weather data for Tanzania">
+<meta property="og:image" content="https://dismastumaini27-svg.github.io/sokodata/website/assets/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1A6A4F">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="home">
@@ -28,6 +37,16 @@
     <div class="hero-card" id="heroCard" aria-live="polite"></div>
     <figcaption class="credit"><span class="sw">Soko la Kariakoo, Dar es Salaam</span><span class="en">Kariakoo market, Dar es Salaam</span> · Moongateclimber, <a href="https://commons.wikimedia.org/wiki/File:Kariakoo_market_dar_es_salaam_2.jpg" rel="noopener">public domain</a></figcaption>
   </figure>
+</div></section>
+
+<section class="band" id="briefSection"><div class="wrap">
+  <div class="band-head"><div><p class="eyebrow"><span class="sw">Habari za soko</span><span class="en">Market news</span></p>
+    <h2><span class="sw">Soko wiki hii</span><span class="en">The market this week</span></h2>
+    <p id="briefSub"></p></div>
+    <a class="btn ghost" href="prices.html"><span class="sw">Bei zote</span><span class="en">All prices</span></a></div>
+  <div class="brief-grid" id="briefBody"></div>
+  <p class="brief-auctions" id="briefAuctions"></p>
+  <p class="credit"><span class="sw">Takwimu ni za taarifa rasmi; "tafsiri" na "matarajio" ni maoni ya SokoData kutokana na data, si ushauri wa uwekezaji.</span><span class="en">Figures come from official reports; "reading" and "outlook" are SokoData's views from the data, not investment advice.</span></p>
 </div></section>
 
 <section class="band flush-top"><div class="wrap">
@@ -67,6 +86,18 @@
       <p class="hm-hint"><span class="sw">Chagua zao, wastani wa mikoa:</span><span class="en">Choose a crop, regional average:</span></p>
       <div class="hm-crops" id="hmCrops"></div>
     </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="band-head"><div><p class="eyebrow"><span class="sw">Kilimo kinakua</span><span class="en">Agriculture is growing</span></p>
+    <h2><span class="sw">Matukio na fursa</span><span class="en">Events and opportunities</span></h2>
+    <p><span class="sw">Maonyesho, uwekezaji na bidhaa mpya katika kilimo cha Tanzania.</span><span class="en">Shows, investment and new products in Tanzanian agriculture.</span></p></div></div>
+  <div id="eventsBody"></div>
+  <div class="sp-teaser card">
+    <div><h3><span class="sw">Mkoa gani unazalisha nini?</span><span class="en">Which region grows what?</span></h3>
+    <p><span class="sw">Kahawa Kagera na Kilimanjaro, korosho Mtwara na Lindi, chai Njombe, pamba Simiyu, alizeti Singida, karafuu Pemba, na zaidi.</span><span class="en">Coffee in Kagera and Kilimanjaro, cashew in Mtwara and Lindi, tea in Njombe, cotton in Simiyu, sunflower in Singida, cloves in Pemba, and more.</span></p></div>
+    <a class="btn" href="regions.html"><span class="sw">Mazao kwa mkoa</span><span class="en">Crops by region</span></a>
   </div>
 </div></section>
 
@@ -112,5 +143,6 @@
 <script src="assets/config.js"></script>
 <script src="assets/site.js"></script>
 <script src="assets/homemap.js"></script>
+<script src="assets/brief.js"></script>
 </body>
 </html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mazao kwa mkoa · SokoData Tanzania</title>
+<meta name="title-sw" content="Mazao kwa mkoa · SokoData Tanzania">
+<meta name="title-en" content="Crops by region · SokoData Tanzania">
+<meta name="description" content="Mikoa ipi inazalisha zao gani Tanzania: kahawa, korosho, chai, pamba, mahindi na mengine. Which Tanzanian regions grow which crops.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="SokoData Tanzania">
+<meta property="og:description" content="Bei za mazao, mifugo na hali ya hewa Tanzania · Crop, livestock and weather data for Tanzania">
+<meta property="og:image" content="https://dismastumaini27-svg.github.io/sokodata/website/assets/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1A6A4F">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="regions">
+<div id="site-header"></div>
+<section class="page-intro"><div class="wrap">
+  <p class="eyebrow"><span class="sw">Mazao kwa mkoa</span><span class="en">Crops by region</span></p>
+  <h1><span class="sw">Kila mkoa na mazao yake makuu</span><span class="en">Each region and its main crops</span></h1>
+  <p><span class="sw">Chagua zao kuona mikoa inayolizalisha zaidi, au bofya mkoa kuona mazao yake. Kila zao lina chanzo chake.</span><span class="en">Pick a crop to see the regions that grow most of it, or click a region to see its crops. Every crop has its source.</span></p>
+</div></section>
+
+<main class="wrap prose-page stack-lg">
+  <section>
+    <div class="sp-chips" id="spChips" role="group" aria-label="Crop"></div>
+    <div class="hm-grid sp-grid">
+      <div>
+        <div class="map-wrap" id="spWrap"><div id="spSvg"></div></div>
+        <div class="map-legend" id="spLegend"></div>
+      </div>
+      <aside class="card sp-panel" id="spPanel" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="sw">Jedwali la mazao na mikoa</span><span class="en">Crops and regions table</span></h2>
+    <div class="table-wrap"><table class="sp-table" id="spTable"></table></div>
+    <p class="credit"><span class="sw">"Mikoa mikuu" ni ile ambayo chanzo kinaitaja kuwa inaongoza; "mingine" ni mikoa mingine inayozalisha. Mpangilio wa mikoa hauonyeshi ukubwa wa uzalishaji isipokuwa pale asilimia zimetajwa. Una taarifa bora zaidi? <a href="about.html#mawasiliano">Tuandikie</a>.</span><span class="en">"Main regions" are those the source names as leading; "others" are other producing regions. The order does not show production size except where percentages are given. Have better information? <a href="about.html#mawasiliano">Write to us</a>.</span></p>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/regions.js"></script>
+</body>
+</html>
