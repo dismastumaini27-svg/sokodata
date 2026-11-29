@@ -27,10 +27,23 @@
     return out;
   }
 
+  function avg(k) {
+    const rs = rows.filter(r => r.crop === k);
+    return [mean(rs.filter(r => r.price != null).map(r => r.price)), mean(rs.filter(r => r.previous != null).map(r => r.previous))];
+  }
+
+  // floating card on the hero photo: three main crops, this week's regional average
+  function heroCard(last, end) {
+    const box = $("heroCard");
+    if (!box) return;
+    box.innerHTML = `<p class="hc-h"><span class="live-dot" aria-hidden="true"></span>${L("Bei za wiki hii", "This week's prices")}</p>` +
+      `<p class="hc-d">${L(`${day(last, "sw")} – ${day(end, "sw")} · wastani wa mikoa`, `${day(last, "en")} – ${day(end, "en")} · regional average`)}</p>` +
+      CROPS.slice(0, 3).map(([k, sw, en]) => { const [cur, prev] = avg(k); return `<div class="hc-r"><span>${L(sw, en)}</span><b>${fmt(cur)} <small>TZS/kg</small></b>${chg(cur, prev)}</div>`; }).join("");
+  }
+
   function list() {
     $("hmCrops").innerHTML = CROPS.map(([k, sw, en]) => {
-      const rs = rows.filter(r => r.crop === k);
-      const cur = mean(rs.filter(r => r.price != null).map(r => r.price)), prev = mean(rs.filter(r => r.previous != null).map(r => r.previous));
+      const [cur, prev] = avg(k);
       return `<button type="button" data-k="${k}" aria-pressed="${k === crop}"><span class="n">${L(sw, en)}</span><span class="p">${fmt(cur)} <small>TZS/kg</small></span>${chg(cur, prev)}</button>`;
     }).join("");
     $("hmCrops").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { crop = b.dataset.k; list(); draw(); }));
@@ -96,6 +109,6 @@
       `<div><b>${fmt(crops.length)}</b><span>${L("bei zilizohifadhiwa", "prices on record")}</span></div>` +
       `<div><b>7</b><span>${L("mazao makuu", "main crops")}</span></div>`;
     $("latestSub").innerHTML = L(`Bei ya jumla, TZS kwa kilo · ${day(last, "sw")} – ${day(end, "sw")} · Wizara ya Kilimo`, `Wholesale, TZS per kg · ${day(last, "en")} – ${day(end, "en")} · Ministry of Agriculture`);
-    list(); draw();
+    list(); draw(); heroCard(last, end);
   }).catch(() => { const s = $("hmSection"); if (s) s.hidden = true; });
 })();

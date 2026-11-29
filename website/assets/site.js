@@ -23,8 +23,8 @@
   if (head) head.outerHTML = `<header class="site-head"><div class="wrap">
     <a class="logo" href="index.html">Soko<span>Data</span><small>Tanzania</small></a>
     <nav class="site-nav" aria-label="Main">${NAV.map(([k, href, sw, en]) => `<a href="${href}"${k === page ? ' aria-current="page"' : ""}>${L(sw, en)}</a>`).join("")}</nav>
-    <div class="head-tools"><div class="lang" role="group" aria-label="Language">
-      <button id="lang-sw" type="button" aria-pressed="${lang === "sw"}">SW</button><button id="lang-en" type="button" aria-pressed="${lang === "en"}">EN</button>
+    <div class="head-tools"><div class="lang" role="group" aria-label="Lugha / Language">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><button id="lang-sw" type="button" aria-pressed="${lang === "sw"}">SW</button><button id="lang-en" type="button" aria-pressed="${lang === "en"}">EN</button>
     </div></div></div></header>`;
 
   const foot = document.getElementById("site-footer");
