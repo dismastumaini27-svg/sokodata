@@ -1,0 +1,20 @@
+# SokoData Tanzania
+
+> Open, sourced data on Tanzanian agricultural markets: weekly regional wholesale crop prices, livestock auction prices, fertiliser guide prices by region, transport cost indicators and daily satellite weather by region, with weekly analysis in Swahili and English. Every figure links to its official source (Ministry of Agriculture, Ministry of Livestock and Fisheries, TFRA, NASA POWER). Views in the analysis are SokoData's own.
+
+## Pages
+- [Prices](https://dismastumaini27-svg.github.io/sokodata/website/prices.html): weekly wholesale prices of 7 food crops by region, history, livestock, sources
+- [Regions](https://dismastumaini27-svg.github.io/sokodata/website/regions.html): which regions grow which crops and keep which livestock, with sources
+- [Inputs and transport](https://dismastumaini27-svg.github.io/sokodata/website/inputs.html): TFRA DAP fertiliser guide prices by region; cost of getting a bag from Dar es Salaam; road distances
+- [Analysis](https://dismastumaini27-svg.github.io/sokodata/website/analysis.html): SokoData's articles on market events
+- [Data](https://dismastumaini27-svg.github.io/sokodata/website/data.html): what data we hold; detailed data on request
+
+## Data files (JSON)
+- [Crop prices](https://dismastumaini27-svg.github.io/sokodata/website/data/crops.json): one row per region, crop and week; TZS per kg; with source link
+- [Livestock prices](https://dismastumaini27-svg.github.io/sokodata/website/data/livestock.json)
+- [Weekly market brief](https://dismastumaini27-svg.github.io/sokodata/website/data/brief.json)
+- [Fertiliser and roads](https://dismastumaini27-svg.github.io/sokodata/website/data/inputs.json)
+- [Crops and livestock by region](https://dismastumaini27-svg.github.io/sokodata/website/data/specialties.json), [livestock](https://dismastumaini27-svg.github.io/sokodata/website/data/livestock_regions.json)
+
+## Citation
+SokoData Tanzania, https://dismastumaini27-svg.github.io/sokodata/website/ (accessed on the date used). Please also cite the original source linked with each figure.
