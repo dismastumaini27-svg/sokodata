@@ -26,13 +26,13 @@
   <p><span class="sw">Bei elekezi za mbolea kwa kila mkoa, na gharama ya kufikisha bidhaa mikoani kutoka Dar es Salaam. Takwimu zote zina chanzo chake.</span><span class="en">Fertiliser guide prices for every region, and what it costs to get goods from Dar es Salaam to each region. Every figure has its source.</span></p>
 </div></section>
 
+<div class="tabs page-tabs"><div class="wrap" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" id="tabbtn-mbolea" aria-controls="tab-mbolea" data-tab="mbolea" aria-selected="true"><span class="sw">Mbolea</span><span class="en">Fertiliser</span></button>
+    <button type="button" role="tab" id="tabbtn-usafiri" aria-controls="tab-usafiri" data-tab="usafiri" aria-selected="false"><span class="sw">Usafiri</span><span class="en">Transport</span></button>
+</div></div>
 <main class="wrap prose-page">
-  <div class="page-tabs" role="tablist">
-    <button type="button" role="tab" data-tab="mbolea" aria-selected="true"><span class="sw">Mbolea</span><span class="en">Fertiliser</span></button>
-    <button type="button" role="tab" data-tab="usafiri" aria-selected="false"><span class="sw">Usafiri</span><span class="en">Transport</span></button>
-  </div>
 
-  <div class="stack-lg" id="tab-mbolea">
+  <div class="stack-lg" id="tab-mbolea" role="tabpanel" aria-labelledby="tabbtn-mbolea">
     <section>
       <div class="band-head"><div>
         <h2><span class="sw">Bei ya mbolea ya DAP kwa mkulima</span><span class="en">DAP fertiliser price paid by farmers</span></h2>
@@ -52,7 +52,7 @@
     </section>
   </div>
 
-  <div class="stack-lg" id="tab-usafiri" hidden>
+  <div class="stack-lg" id="tab-usafiri" role="tabpanel" aria-labelledby="tabbtn-usafiri" hidden>
     <section>
       <div class="band-head"><div>
         <h2><span class="sw">Gharama ya kufikisha mfuko mkoani</span><span class="en">Cost of getting a bag to each region</span></h2>
