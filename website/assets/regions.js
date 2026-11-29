@@ -71,5 +71,6 @@
     const want = location.hash.slice(1);
     if (want) sel = crops.find(c => c.k === want) || sel;
     table(); render();
+    window.addEventListener("sd-tab", e => { if (e.detail === "mazao") render(); });
   }).catch(() => { $("spPanel").textContent = "Data haikupatikana / Data could not be loaded."; });
 })();

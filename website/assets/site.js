@@ -10,7 +10,8 @@
   const NAV = [
     ["home", "index.html", "Nyumbani", "Home"],
     ["prices", "prices.html", "Bei", "Prices"],
-    ["regions", "regions.html", "Mazao kwa mkoa", "Crops by region"],
+    ["regions", "regions.html", "Mikoa", "Regions"],
+    ["inputs", "inputs.html", "Pembejeo na usafiri", "Inputs and transport"],
     ["data", "data.html", "Data", "Data"],
     ["about", "about.html", "Kuhusu sisi", "About us"],
     ["project", "project.html", "Mradi", "The project"]
