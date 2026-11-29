@@ -1,0 +1,4 @@
+{
+  "note": "Matukio na fursa za kilimo. Each item: date (YYYY-MM-DD), end (optional), place, title_sw, title_en, text_sw, text_en, kind (event|investment|opportunity|product), url (official page only).",
+  "items": []
+}

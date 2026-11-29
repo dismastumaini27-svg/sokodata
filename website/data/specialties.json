@@ -1,0 +1,378 @@
+{
+ "updated": "2026-11-29",
+ "note": "main = leading producers named by the source; also = other producing regions",
+ "crops": [
+  {
+   "k": "kahawa",
+   "sw": "Kahawa",
+   "en": "Coffee",
+   "color": "#6b4423",
+   "main": [
+    "Kagera",
+    "Kilimanjaro",
+    "Arusha",
+    "Mbeya",
+    "Songwe",
+    "Ruvuma"
+   ],
+   "also": [
+    "Kigoma",
+    "Mara",
+    "Iringa"
+   ],
+   "sw_note": "Arabika kaskazini (Kilimanjaro, Arusha) na Nyanda za Juu Kusini (Mbeya, Songwe, Ruvuma); Robusta Kagera, inayozalisha zaidi ya nusu ya kahawa yote. Mnada wa kila wiki Moshi.",
+   "en_note": "Arabica in the north (Kilimanjaro, Arusha) and the Southern Highlands (Mbeya, Songwe, Ruvuma); Robusta in Kagera, which grows over half of all coffee. Weekly auction in Moshi.",
+   "src": [
+    {
+     "title": "EU Capacity4dev, coffee value chain analysis",
+     "url": "https://capacity4dev.europa.eu/media/282845/download/9e7c4d28-9be1-4b19-9bd0-7cfc619c49df_en"
+    },
+    {
+     "title": "Royal Coffee, Tanzania export review",
+     "url": "https://royalcoffee.com/tanzania-export-review/"
+    }
+   ]
+  },
+  {
+   "k": "korosho",
+   "sw": "Korosho",
+   "en": "Cashew",
+   "color": "#b98208",
+   "main": [
+    "Mtwara",
+    "Lindi",
+    "Ruvuma",
+    "Pwani"
+   ],
+   "also": [
+    "Tanga"
+   ],
+   "sw_note": "Mtwara takriban 54%, Lindi 28%, Ruvuma 11%, Pwani 7% ya korosho ghafi (Bodi ya Korosho). Inauzwa kwa minada inayosimamiwa na serikali.",
+   "en_note": "Mtwara about 54%, Lindi 28%, Ruvuma 11%, Pwani 7% of raw cashew (Cashewnut Board). Sold through government-supervised auctions.",
+   "src": [
+    {
+     "title": "Daily News, Cashew production up by 14pc",
+     "url": "https://dailynews.co.tz/cashew-production-up-by-14pc-2/"
+    }
+   ]
+  },
+  {
+   "k": "chai",
+   "sw": "Chai",
+   "en": "Tea",
+   "color": "#2e7d32",
+   "main": [
+    "Njombe",
+    "Iringa",
+    "Mbeya"
+   ],
+   "also": [
+    "Tanga",
+    "Kagera",
+    "Mara"
+   ],
+   "sw_note": "Nyanda za Juu Kusini (Njombe, Iringa, Mbeya) zinazalisha zaidi ya 70% ya chai.",
+   "en_note": "The Southern Highlands (Njombe, Iringa, Mbeya) grow over 70% of the tea.",
+   "src": [
+    {
+     "title": "AllAfrica / Daily News, New factories fuel tea production growth",
+     "url": "https://allafrica.com/stories/202509250306.html"
+    }
+   ]
+  },
+  {
+   "k": "pamba",
+   "sw": "Pamba",
+   "en": "Cotton",
+   "color": "#7a8a99",
+   "main": [
+    "Simiyu",
+    "Shinyanga",
+    "Mwanza",
+    "Geita",
+    "Tabora",
+    "Mara"
+   ],
+   "also": [
+    "Singida",
+    "Kigoma",
+    "Katavi"
+   ],
+   "sw_note": "Takriban 94% ya pamba hulimwa kaskazini-magharibi; Simiyu peke yake karibu 47%.",
+   "en_note": "About 94% of cotton is grown in the north-west; Simiyu alone about 47%.",
+   "src": [
+    {
+     "title": "USDA FAS, Tanzania cotton report (2020)",
+     "url": "https://ipad.fas.usda.gov/highlights/2020/09/Tanzania/index.pdf"
+    }
+   ]
+  },
+  {
+   "k": "tumbaku",
+   "sw": "Tumbaku",
+   "en": "Tobacco",
+   "color": "#8d6e3f",
+   "main": [
+    "Tabora",
+    "Katavi",
+    "Shinyanga",
+    "Ruvuma",
+    "Mbeya"
+   ],
+   "also": [
+    "Kigoma",
+    "Songwe",
+    "Iringa",
+    "Geita",
+    "Kagera"
+   ],
+   "sw_note": "Tabora ndiyo kitovu cha tumbaku; Katavi, Shinyanga, Mbeya na Ruvuma pia ni muhimu.",
+   "en_note": "Tabora is the centre of tobacco; Katavi, Shinyanga, Mbeya and Ruvuma also matter.",
+   "src": [
+    {
+     "title": "The Citizen, Government plans to revive tobacco production in Ruvuma",
+     "url": "https://www.thecitizen.co.tz/tanzania/news/national/glimmer-of-hope-as-government-plans-to-revive-tobacco-production-in-ruvuma-3745350"
+    }
+   ]
+  },
+  {
+   "k": "alizeti",
+   "sw": "Alizeti",
+   "en": "Sunflower",
+   "color": "#e0a800",
+   "main": [
+    "Singida",
+    "Dodoma",
+    "Manyara"
+   ],
+   "also": [
+    "Njombe",
+    "Rukwa",
+    "Iringa",
+    "Mbeya",
+    "Morogoro",
+    "Tabora"
+   ],
+   "sw_note": "Ukanda wa Kati (Dodoma, Singida, Manyara) ndio kiini cha alizeti na viwanda vidogo vya mafuta ya kula.",
+   "en_note": "The Central Corridor (Dodoma, Singida, Manyara) is the heart of sunflower and small cooking-oil mills.",
+   "src": [
+    {
+     "title": "Farm Africa, Tanzania sunflower market assessment",
+     "url": "https://www.farmafrica.org/us/downloads/resources/tanzania-sunflower-market-assessment-report.pdf"
+    },
+    {
+     "title": "Wageningen, sunflower climate risk profile",
+     "url": "https://edepot.wur.nl/696094"
+    }
+   ]
+  },
+  {
+   "k": "mahindi",
+   "sw": "Mahindi",
+   "en": "Maize",
+   "color": "#d4a017",
+   "main": [
+    "Ruvuma",
+    "Mbeya",
+    "Rukwa",
+    "Njombe",
+    "Iringa",
+    "Songwe",
+    "Katavi"
+   ],
+   "also": [
+    "Kigoma",
+    "Tabora",
+    "Manyara",
+    "Morogoro"
+   ],
+   "sw_note": "Nyanda za Juu Kusini ni ghala la chakula: njia kuu ya mahindi ni kutoka Rukwa, Mbeya, Njombe na Ruvuma kwenda Dar es Salaam.",
+   "en_note": "The Southern Highlands are the breadbasket: the main maize route runs from Rukwa, Mbeya, Njombe and Ruvuma to Dar es Salaam.",
+   "src": [
+    {
+     "title": "FEWS NET, Tanzania market fundamentals",
+     "url": "https://fews.net/east-africa/tanzania/market-fundamentals/august-2018"
+    }
+   ]
+  },
+  {
+   "k": "mpunga",
+   "sw": "Mpunga",
+   "en": "Rice",
+   "color": "#4f8a8b",
+   "main": [
+    "Morogoro",
+    "Mbeya",
+    "Shinyanga",
+    "Mwanza",
+    "Tabora",
+    "Rukwa"
+   ],
+   "also": [
+    "Simiyu",
+    "Geita",
+    "Katavi",
+    "Pwani"
+   ],
+   "sw_note": "Mikoa sita (Shinyanga, Tabora, Mwanza, Mbeya, Rukwa, Morogoro) inazalisha takriban 70% ya mchele.",
+   "en_note": "Six regions (Shinyanga, Tabora, Mwanza, Mbeya, Rukwa, Morogoro) grow about 70% of the rice.",
+   "src": [
+    {
+     "title": "IRRI, Tanzania",
+     "url": "https://www.irri.org/where-we-work/tanzania"
+    }
+   ]
+  },
+  {
+   "k": "ufuta",
+   "sw": "Ufuta",
+   "en": "Sesame",
+   "color": "#a1887f",
+   "main": [
+    "Lindi",
+    "Mtwara",
+    "Ruvuma"
+   ],
+   "also": [
+    "Songwe",
+    "Dodoma",
+    "Manyara",
+    "Singida",
+    "Morogoro",
+    "Katavi",
+    "Pwani"
+   ],
+   "sw_note": "Lindi na Mtwara ndio vinara; unauzwa kupitia soko la bidhaa TMX.",
+   "en_note": "Lindi and Mtwara lead; it is sold through the TMX commodity exchange.",
+   "src": [
+    {
+     "title": "IPP Media, 200,000 tonnes of sesame traded via TMX",
+     "url": "https://ippmedia.co.tz/the-guardian/features/read/tanzania-trades-over-200000-tonnes-of-sesame-via-online-exchange-platform-2025-08-07-180558"
+    }
+   ]
+  },
+  {
+   "k": "parachichi",
+   "sw": "Parachichi",
+   "en": "Avocado",
+   "color": "#558b2f",
+   "main": [
+    "Njombe",
+    "Mbeya",
+    "Songwe",
+    "Iringa",
+    "Kilimanjaro"
+   ],
+   "also": [
+    "Arusha",
+    "Tanga",
+    "Kagera",
+    "Kigoma",
+    "Morogoro"
+   ],
+   "sw_note": "Zao la kuuza nje linalokua haraka; mavuno Desemba–Machi kusini na Mei–Agosti Kilimanjaro.",
+   "en_note": "A fast-growing export crop; harvest December–March in the south and May–August in Kilimanjaro.",
+   "src": [
+    {
+     "title": "Juma et al., avocado value chain in Tanzania (MDPI Agronomy)",
+     "url": "https://mdpi.com/2073-4395/9/11/749"
+    }
+   ]
+  },
+  {
+   "k": "viazi",
+   "sw": "Viazi mviringo",
+   "en": "Irish potatoes",
+   "color": "#9e7b4f",
+   "main": [
+    "Njombe",
+    "Mbeya",
+    "Iringa"
+   ],
+   "also": [
+    "Kilimanjaro",
+    "Rukwa",
+    "Kagera",
+    "Arusha"
+   ],
+   "sw_note": "Iringa, Njombe na Mbeya huzalisha 70–80% ya viazi mviringo.",
+   "en_note": "Iringa, Njombe and Mbeya grow 70–80% of Irish potatoes.",
+   "src": [
+    {
+     "title": "RVO, Seed potatoes Tanzania quick scan",
+     "url": "https://rvo.nl/sites/default/files/2017/05/Seed_potatoes_tanzania_quick_scan.pdf"
+    }
+   ]
+  },
+  {
+   "k": "ndizi",
+   "sw": "Ndizi",
+   "en": "Bananas",
+   "color": "#c0b000",
+   "main": [
+    "Kagera",
+    "Kilimanjaro"
+   ],
+   "also": [
+    "Mbeya",
+    "Ruvuma",
+    "Tanga",
+    "Kigoma",
+    "Arusha"
+   ],
+   "sw_note": "Kagera ina kaya nyingi zaidi zinazolima ndizi (67%), ikifuatiwa na Kilimanjaro (39%).",
+   "en_note": "Kagera has the most households growing bananas (67%), followed by Kilimanjaro (39%).",
+   "src": [
+    {
+     "title": "NBS, Census 2012 atlas: households growing bananas",
+     "url": "https://www.nbs.go.tz/nbs/takwimu/census2012/atlas/Proportion_of_household_grow_Banana.pdf"
+    }
+   ]
+  },
+  {
+   "k": "karafuu",
+   "sw": "Karafuu",
+   "en": "Cloves",
+   "color": "#8e3b2f",
+   "main": [
+    "Kaskazini Pemba",
+    "Kusini Pemba"
+   ],
+   "also": [
+    "Kaskazini Unguja",
+    "Kusini Unguja",
+    "Tanga",
+    "Morogoro"
+   ],
+   "sw_note": "Zanzibar, hasa Pemba, ni chimbuko la karafuu; Tanga na Morogoro pia zinaongeza uzalishaji.",
+   "en_note": "Zanzibar, above all Pemba, is the home of cloves; Tanga and Morogoro are also growing more.",
+   "src": [
+    {
+     "title": "ITC, spices export guide for Tanzania",
+     "url": "https://intracen.org/es/media/6470"
+    }
+   ]
+  },
+  {
+   "k": "mkonge",
+   "sw": "Mkonge",
+   "en": "Sisal",
+   "color": "#6d8b74",
+   "main": [
+    "Tanga"
+   ],
+   "also": [
+    "Morogoro",
+    "Kilimanjaro"
+   ],
+   "sw_note": "Zao la biashara la zamani zaidi Tanzania; mashamba makubwa yako Tanga.",
+   "en_note": "Tanzania's oldest commercial crop; the big estates are in Tanga.",
+   "src": [
+    {
+     "title": "Wikipedia, Sisal production in Tanzania",
+     "url": "https://en.wikipedia.org/wiki/Sisal_production_in_Tanzania"
+    }
+   ]
+  }
+ ]
+}

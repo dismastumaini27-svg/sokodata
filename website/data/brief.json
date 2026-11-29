@@ -1,0 +1,55 @@
+{
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-27",
+  "published": "2026-11-29",
+  "regions_reporting": 13,
+  "items": [
+    {
+      "tag": "up",
+      "title_sw": "Bei ya maharage imepanda 5.7% wiki hii",
+      "title_en": "Bean prices rose 5.7% this week",
+      "figure": "3,300 TZS/kg",
+      "body_sw": "Wastani wa mikoa ulipanda kutoka 3,120 hadi 3,300 TZS kwa kilo. Mwanza ilipanda kutoka 2,900 hadi 3,500 (+21%), Tabora kutoka 3,500 hadi 4,200 (+20%) na Rukwa kutoka 2,500 hadi 3,000 (+20%). Shinyanga ilishuka kutoka 3,800 hadi 3,200 (−16%).",
+      "body_en": "The regional average rose from 3,120 to 3,300 TZS per kg. Mwanza went from 2,900 to 3,500 (+21%), Tabora from 3,500 to 4,200 (+20%) and Rukwa from 2,500 to 3,000 (+20%). Shinyanga fell from 3,800 to 3,200 (−16%).",
+      "why_sw": "Tafsiri yetu: maharage ya msimu uliopita yanapungua sokoni kabla ya mavuno mapya, hivyo bei hupanda mwishoni mwa mwaka. Sababu hii haijathibitishwa na wafanyabiashara.",
+      "why_en": "Our reading: last season's beans are running low before the new harvest, which usually lifts prices at the end of the year. Traders have not confirmed this."
+    },
+    {
+      "tag": "flat",
+      "title_sw": "Mahindi: bei imetulia, matarajio ni kupanda kidogo",
+      "title_en": "Maize: steady now, expected to edge up",
+      "figure": "708 TZS/kg",
+      "body_sw": "Wastani ni 708 TZS kwa kilo (+1.1% kwa wiki), chini ya 756 ya mwanzo wa Oktoba 2025. Bei ya chini kabisa ni Iringa na Ruvuma (500); ya juu ni Lindi na Mwanza (900).",
+      "body_en": "The average is 708 TZS per kg (+1.1% on the week), below 756 in early October 2025. The cheapest are Iringa and Ruvuma (500); the dearest Lindi and Mwanza (900).",
+      "why_sw": "Matarajio: kuanzia Desemba hadi Februari akiba ya mahindi hupungua wakati wa kupanda, hivyo bei inaweza kupanda kidogo. Mwaka jana FAO iliripoti ongezeko la takriban 11% kati ya Oktoba 2025 na Machi 2026. Uhakika: wa chini hadi wa kati; mikoa 13 tu iliripoti wiki hii.",
+      "why_en": "Outlook: from December to February maize stocks fall during planting, so prices may rise a little. Last year FAO reported a rise of about 11% between October 2025 and March 2026. Confidence: low to medium; only 13 regions reported this week."
+    },
+    {
+      "tag": "up",
+      "title_sw": "Viazi mviringo juu kuliko mwaka jana",
+      "title_en": "Potatoes above last year",
+      "figure": "1,133 TZS/kg",
+      "body_sw": "Wastani ni 1,133 TZS kwa kilo, takriban 37% juu ya 825 ya mwanzo wa Oktoba 2025. Dodoma ilipanda kutoka 900 hadi 1,100 na Lindi kutoka 1,200 hadi 1,400.",
+      "body_en": "The average is 1,133 TZS per kg, about 37% above 825 in early October 2025. Dodoma rose from 900 to 1,100 and Lindi from 1,200 to 1,400.",
+      "why_sw": "",
+      "why_en": ""
+    }
+  ],
+  "rain": {
+    "period_sw": "Siku 30 hadi 25 Nov 2026, ikilinganishwa na kipindi kama hicho mwaka 2025",
+    "period_en": "30 days to 25 Nov 2026, compared with the same period in 2025",
+    "summary_sw": "Kaskazini na Kanda ya Ziwa zimepata mvua nyingi zaidi kuliko mwaka jana. Kusini na pwani ni kavu zaidi. Dodoma na Singida zilipata karibu milimita 1 tu wiki hii.",
+    "summary_en": "The north and the Lake Zone have had much more rain than last year. The south and the coast are drier. Dodoma and Singida had only about 1 mm this week.",
+    "wetter": [["Kigoma", 230, 116], ["Geita", 198, 87], ["Mara", 157, 87], ["Arusha", 102, 37], ["Kilimanjaro", 88, 41], ["Manyara", 77, 28]],
+    "drier": [["Dar es Salaam", 67, 120], ["Mbeya", 87, 119], ["Ruvuma", 48, 102], ["Iringa", 50, 95], ["Mtwara", 51, 77]],
+    "source": "NASA POWER"
+  },
+  "season": {
+    "sw": "Huu ni msimu wa mvua za vuli katika maeneo yenye misimu miwili ya mvua (kaskazini, Kanda ya Ziwa na pwani), na mwanzo wa mvua za msimu (Novemba hadi Aprili) katika mikoa ya kati, kusini na magharibi. Wakulima wa Nyanda za Juu Kusini wanaanza kupanda mahindi.",
+    "en": "This is the short-rains (vuli) season in areas with two rainy seasons (the north, the Lake Zone and the coast), and the start of the single long season (November to April) in the central, southern and western regions. Farmers in the Southern Highlands are starting to plant maize."
+  },
+  "auctions": {
+    "sw": "Minada ya msimu: korosho kupitia TMX na Bodi ya Korosho (Mtwara, Lindi, Ruvuma, Pwani); kahawa kila wiki Moshi (Bodi ya Kahawa); chai kupitia mnada wa kidijitali wa Bodi ya Chai. Tutaanza kuripoti matokeo yake hapa.",
+    "en": "Season auctions: cashew through TMX and the Cashewnut Board (Mtwara, Lindi, Ruvuma, Pwani); coffee weekly in Moshi (Tanzania Coffee Board); tea through the Tea Board's digital auction. We will start reporting their results here."
+  }
+}
