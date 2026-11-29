@@ -11,7 +11,7 @@
     ["home", "index.html", "Nyumbani", "Home"],
     ["prices", "prices.html", "Bei", "Prices"],
     ["regions", "regions.html", "Mikoa", "Regions"],
-    ["inputs", "inputs.html", "Pembejeo na usafiri", "Inputs and transport"],
+    ["inputs", "inputs.html", "Pembejeo", "Inputs"],
     ["analysis", "analysis.html", "Uchambuzi", "Analysis"],
     ["data", "data.html", "Data", "Data"],
     ["about", "about.html", "Kuhusu sisi", "About us"]

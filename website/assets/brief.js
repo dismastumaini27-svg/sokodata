@@ -42,10 +42,10 @@
     if (!box) return;
     const today = new Date().toISOString().slice(0, 10);
     const list = ((e && e.items) || []).filter(x => (x.end || x.date) >= today).sort((a, b) => a.date < b.date ? -1 : 1);
-    if (!list.length) {
-      box.innerHTML = `<p class="ev-empty">${L("Matukio, maonyesho, fursa za uwekezaji na bidhaa mpya za kilimo zitaonyeshwa hapa. Una tukio? <a href=\"about.html#mawasiliano\">Tutumie</a>.", "Farm events, shows, investment opportunities and new agricultural products will be listed here. Have an event? <a href=\"about.html#mawasiliano\">Send it to us</a>.")}</p>`;
-      return;
-    }
+    // The section stays hidden until there is at least one current item: an empty block on the home page looks unfinished.
+    const sec = $("eventsSection");
+    if (!list.length) { if (sec) sec.hidden = true; return; }
+    if (sec) sec.hidden = false;
     box.innerHTML = `<div class="ev-grid">` + list.map(x => {
       const k = KIND[x.kind] || KIND.event;
       const when = x.end && x.end !== x.date ? `${day(x.date, "sw")} – ${day(x.end, "sw")}` : day(x.date, "sw");
@@ -59,7 +59,27 @@
     }).join("") + `</div>`;
   }
 
+  // Latest analysis: teasers read straight from analysis.html, so each article is written in one place only.
+  function posts(html) {
+    const box = $("postsBody"), sec = $("postsSection");
+    if (!box || !html) return;
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const list = [...doc.querySelectorAll("article.post")].slice(0, 3);
+    if (!list.length) return;
+    const both = (el, fb) => el ? el.innerHTML : fb;
+    box.innerHTML = list.map(a => {
+      const tag = a.querySelector(".post-tag"), time = a.querySelector("time"), h = a.querySelector("h2"), lead = a.querySelector(".lead-p");
+      return `<a class="card post-card" href="analysis.html#${esc(a.id)}">
+        <p class="post-meta">${tag ? `<span class="post-tag">${both(tag, "")}</span>` : ""}${time ? esc(time.textContent) : ""}</p>
+        <h3>${both(h, "")}</h3>
+        ${lead ? `<p class="post-lead">${lead.innerHTML}</p>` : ""}
+        <span class="more">${L("Soma zaidi", "Read more")} →</span></a>`;
+    }).join("");
+    sec.hidden = false;
+  }
+
   const get = u => fetch(u, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null);
+  fetch("analysis.html", { cache: "no-cache" }).then(r => r.ok ? r.text() : null).catch(() => null).then(posts);
   Promise.all([get("data/brief.json"), get("data/events.json")]).then(([b, e]) => {
     if (b) brief(b); else { const s = $("briefSection"); if (s) s.hidden = true; }
     events(e);
