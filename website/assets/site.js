@@ -12,9 +12,9 @@
     ["prices", "prices.html", "Bei", "Prices"],
     ["regions", "regions.html", "Mikoa", "Regions"],
     ["inputs", "inputs.html", "Pembejeo na usafiri", "Inputs and transport"],
+    ["analysis", "analysis.html", "Uchambuzi", "Analysis"],
     ["data", "data.html", "Data", "Data"],
-    ["about", "about.html", "Kuhusu sisi", "About us"],
-    ["project", "project.html", "Mradi", "The project"]
+    ["about", "about.html", "Kuhusu sisi", "About us"]
   ];
 
   let lang = "sw";
@@ -50,6 +50,7 @@
         <li><a href="data.html#ombi">${L("Omba data", "Request data")}</a></li>
         <li><a href="prices.html#vyanzo">${L("Vyanzo", "Sources")}</a></li></ul></div>
       <div><h4>${L("Mradi", "Project")}</h4><ul>
+        <li><a href="project.html">${L("Kuhusu mradi", "About the project")}</a></li>
         <li><a href="project.html#ramani">${L("Mpango wa kazi", "Roadmap")}</a></li>
         <li><a href="about.html#mawasiliano">${L("Wasiliana nasi", "Contact us")}</a></li>
         <li><a href="${CFG.repo || "#"}" rel="noopener">GitHub</a></li></ul></div>
