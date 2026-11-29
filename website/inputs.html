@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pembejeo na usafiri · SokoData Tanzania</title>
+<meta name="title-sw" content="Pembejeo na usafiri · SokoData Tanzania">
+<meta name="title-en" content="Inputs and transport · SokoData Tanzania">
+<meta name="description" content="Bei elekezi za mbolea kwa kila mkoa, gharama za kufikisha bidhaa mikoani, umbali na muda wa safari. Fertiliser prices by region and transport costs in Tanzania.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="SokoData Tanzania">
+<meta property="og:description" content="Bei za mazao, mifugo na hali ya hewa Tanzania · Crop, livestock and weather data for Tanzania">
+<meta property="og:image" content="https://dismastumaini27-svg.github.io/sokodata/website/assets/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1A6A4F">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="inputs">
+<div id="site-header"></div>
+<section class="page-intro"><div class="wrap">
+  <p class="eyebrow"><span class="sw">Pembejeo na usafiri</span><span class="en">Inputs and transport</span></p>
+  <h1><span class="sw">Gharama za kuzalisha na kusafirisha</span><span class="en">The cost of growing and moving produce</span></h1>
+  <p><span class="sw">Bei elekezi za mbolea kwa kila mkoa, na gharama ya kufikisha bidhaa mikoani kutoka Dar es Salaam. Takwimu zote zina chanzo chake.</span><span class="en">Fertiliser guide prices for every region, and what it costs to get goods from Dar es Salaam to each region. Every figure has its source.</span></p>
+</div></section>
+
+<main class="wrap prose-page">
+  <div class="page-tabs" role="tablist">
+    <button type="button" role="tab" data-tab="mbolea" aria-selected="true"><span class="sw">Mbolea</span><span class="en">Fertiliser</span></button>
+    <button type="button" role="tab" data-tab="usafiri" aria-selected="false"><span class="sw">Usafiri</span><span class="en">Transport</span></button>
+  </div>
+
+  <div class="stack-lg" id="tab-mbolea">
+    <section>
+      <div class="band-head"><div>
+        <h2><span class="sw">Bei ya mbolea ya DAP kwa mkulima</span><span class="en">DAP fertiliser price paid by farmers</span></h2>
+        <p id="fzSub"></p></div></div>
+      <div class="hm-grid sp-grid">
+        <div>
+          <div class="map-wrap" id="fzWrap"><div id="fzSvg" class="sp-svg"></div><div class="map-tip" id="fzTip" hidden></div></div>
+          <div class="map-legend" id="fzLegend"></div>
+        </div>
+        <aside class="card sp-panel" id="fzPanel"></aside>
+      </div>
+    </section>
+    <section>
+      <h2><span class="sw">Mikoa yote</span><span class="en">All regions</span></h2>
+      <div class="table-wrap"><table class="sp-table num-table" id="fzTable"></table></div>
+      <p class="credit" id="fzCredit"></p>
+    </section>
+  </div>
+
+  <div class="stack-lg" id="tab-usafiri" hidden>
+    <section>
+      <div class="band-head"><div>
+        <h2><span class="sw">Gharama ya kufikisha mfuko mkoani</span><span class="en">Cost of getting a bag to each region</span></h2>
+        <p><span class="sw">Tofauti kati ya bei elekezi ya mfuko wa DAP wa kilo 50 mkoani na Dar es Salaam (bandari). Tofauti hii kwa kiasi kikubwa ni gharama ya usafiri na usambazaji.</span><span class="en">The gap between the guide price of a 50 kg DAP bag in each region and in Dar es Salaam (the port). The gap is mostly the cost of transport and distribution.</span></p></div></div>
+      <div class="hm-grid sp-grid">
+        <div>
+          <div class="map-wrap" id="trWrap"><div id="trSvg" class="sp-svg"></div><div class="map-tip" id="trTip" hidden></div></div>
+          <div class="map-legend" id="trLegend"></div>
+        </div>
+        <aside class="card sp-panel" id="trPanel"></aside>
+      </div>
+    </section>
+    <section>
+      <h2><span class="sw">Kikokotoo cha usafiri</span><span class="en">Transport calculator</span></h2>
+      <div class="card calc">
+        <label><span class="sw">Kutoka</span><span class="en">From</span><select id="cFrom"></select></label>
+        <label><span class="sw">Kwenda</span><span class="en">To</span><select id="cTo"></select></label>
+        <label><span class="sw">Tani</span><span class="en">Tonnes</span><input id="cT" type="number" min="0" step="0.5" value="10"></label>
+        <label><span class="sw">Kiwango chako: TZS kwa tani kwa km</span><span class="en">Your rate: TZS per tonne per km</span><input id="cR" type="number" min="0" step="10" placeholder="mf. / e.g. 150"></label>
+        <div class="calc-out" id="cOut" aria-live="polite"></div>
+      </div>
+      <p class="credit"><span class="sw">Weka kiwango unacholipa msafirishaji. Hatuweki kiwango cha kubuni; tunakusanya viwango halisi kutoka kwa mawakala wa masoko na tutaviweka hapa.</span><span class="en">Enter the rate your transporter charges. We do not put in a made-up rate; we are collecting real rates from market agents and will show them here.</span></p>
+    </section>
+    <section>
+      <h2><span class="sw">Umbali na muda wa safari kwa barabara</span><span class="en">Road distance and travel time</span></h2>
+      <div class="table-wrap"><table class="sp-table num-table" id="roadTable"></table></div>
+      <p class="credit" id="roadCredit"></p>
+    </section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/inputs.js"></script>
+<script src="assets/tabs.js"></script>
+</body>
+</html>

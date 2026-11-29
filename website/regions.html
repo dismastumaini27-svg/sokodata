@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mazao kwa mkoa · SokoData Tanzania</title>
-<meta name="title-sw" content="Mazao kwa mkoa · SokoData Tanzania">
-<meta name="title-en" content="Crops by region · SokoData Tanzania">
+<title>Mikoa: mazao na mifugo · SokoData Tanzania</title>
+<meta name="title-sw" content="Mikoa: mazao na mifugo · SokoData Tanzania">
+<meta name="title-en" content="Regions: crops and livestock · SokoData Tanzania">
 <meta name="description" content="Mikoa ipi inazalisha zao gani Tanzania: kahawa, korosho, chai, pamba, mahindi na mengine. Which Tanzanian regions grow which crops.">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -21,12 +21,17 @@
 <body data-page="regions">
 <div id="site-header"></div>
 <section class="page-intro"><div class="wrap">
-  <p class="eyebrow"><span class="sw">Mazao kwa mkoa</span><span class="en">Crops by region</span></p>
-  <h1><span class="sw">Kila mkoa na mazao yake makuu</span><span class="en">Each region and its main crops</span></h1>
-  <p><span class="sw">Chagua zao kuona mikoa inayolizalisha zaidi, au bofya mkoa kuona mazao yake. Kila zao lina chanzo chake.</span><span class="en">Pick a crop to see the regions that grow most of it, or click a region to see its crops. Every crop has its source.</span></p>
+  <p class="eyebrow"><span class="sw">Mikoa</span><span class="en">Regions</span></p>
+  <h1><span class="sw">Kila mkoa na mazao na mifugo yake</span><span class="en">Each region, its crops and its livestock</span></h1>
+  <p><span class="sw">Chagua zao au mfugo kuona mikoa inayoongoza, au bofya mkoa kuona unachozalisha. Kila taarifa ina chanzo chake.</span><span class="en">Pick a crop or an animal to see the leading regions, or click a region to see what it produces. Everything has its source.</span></p>
 </div></section>
 
-<main class="wrap prose-page stack-lg">
+<main class="wrap prose-page">
+  <div class="page-tabs" role="tablist">
+    <button type="button" role="tab" data-tab="mazao" aria-selected="true"><span class="sw">Mazao</span><span class="en">Crops</span></button>
+    <button type="button" role="tab" data-tab="mifugo" aria-selected="false"><span class="sw">Mifugo</span><span class="en">Livestock</span></button>
+  </div>
+  <div class="stack-lg" id="tab-mazao">
   <section>
     <div class="sp-chips" id="spChips" role="group" aria-label="Crop"></div>
     <div class="hm-grid sp-grid">
@@ -43,11 +48,28 @@
     <div class="table-wrap"><table class="sp-table" id="spTable"></table></div>
     <p class="credit"><span class="sw">"Mikoa mikuu" ni ile ambayo chanzo kinaitaja kuwa inaongoza; "mingine" ni mikoa mingine inayozalisha. Mpangilio wa mikoa hauonyeshi ukubwa wa uzalishaji isipokuwa pale asilimia zimetajwa. Una taarifa bora zaidi? <a href="about.html#mawasiliano">Tuandikie</a>.</span><span class="en">"Main regions" are those the source names as leading; "others" are other producing regions. The order does not show production size except where percentages are given. Have better information? <a href="about.html#mawasiliano">Write to us</a>.</span></p>
   </section>
+  </div>
+
+  <div class="stack-lg" id="tab-mifugo" hidden>
+  <section>
+    <div class="sp-chips" id="lvChips" role="group" aria-label="Livestock"></div>
+    <div class="hm-grid sp-grid">
+      <div>
+        <div class="map-wrap"><div id="lvSvg" class="sp-svg"></div></div>
+        <div class="map-legend" id="lvLegend"></div>
+      </div>
+      <aside class="card sp-panel" id="lvPanel" aria-live="polite"></aside>
+    </div>
+    <p class="credit"><span class="sw">Idadi ni za wafugaji wadogo kutoka Sensa ya Kilimo 2019/20 (NBS); asilimia ni sehemu ya jumla ya nchi. Bei ni za minada iliyoripotiwa na Wizara ya Mifugo na Uvuvi kwenye taarifa yake ya karibuni tuliyonayo; tutaziongeza kadri taarifa mpya zinavyotoka.</span><span class="en">Numbers are smallholder figures from the 2019/20 Agriculture Census (NBS); percentages are shares of the national total. Prices are from the auction markets in the latest Ministry of Livestock and Fisheries report we hold; we add new reports as they come out.</span></p>
+  </section>
+  </div>
 </main>
 
 <div id="site-footer"></div>
 <script src="assets/config.js"></script>
 <script src="assets/site.js"></script>
 <script src="assets/regions.js"></script>
+<script src="assets/livestock-map.js"></script>
+<script src="assets/tabs.js"></script>
 </body>
 </html>
